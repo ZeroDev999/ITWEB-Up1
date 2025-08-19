@@ -100,6 +100,7 @@ if (isset($_SESSION['cart']) && count($_SESSION['cart']) > 0) {
                                             <input type="hidden" name="action" value="remove">
                                         </form>
                                     </div>
+
                                     <!-- <div class="btn-group" role="group" aria-label="Basic example">
                                         <button class="btn btn-success btn-sm">
                                             <i class="bi bi-plus-circle-fill"></i> เพิ่ม
@@ -114,6 +115,9 @@ if (isset($_SESSION['cart']) && count($_SESSION['cart']) > 0) {
                                 </li>
                             <?php endforeach; ?>
                         </ul>
+
+                        <div><p class="mb-1"><strong>Total Price:</strong> <?= number_format($total, 2); ?> บาท</p></div>
+
                     <?php else: ?>
                         <p class="text-center col-12">ไม่มีสินค้าในตระกล้า</p>
                     <?php endif; ?>
