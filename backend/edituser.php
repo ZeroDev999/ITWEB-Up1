@@ -49,7 +49,7 @@ include 'controls/idUser.php';
                 <div class="mb-3">
                     <label for="">Email</label>
                     <input type="email" name="email" class="form-control" value="<?= htmlspecialchars($user['email']); ?>">
-                </div>
+                </div>  
                 <div class="mb-3">
                     <label for="">Picture</label>
                     <input type="file" name="profile_image" class="form-control">

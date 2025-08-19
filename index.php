@@ -21,6 +21,7 @@ if (!isset($_SESSION['user_id'])) {
 </head>
 
 <body class="d-flex flex-column min-vh-100">
+    
     <?php include './components/header.php'; ?>
 
     <!-- Hero Section -->

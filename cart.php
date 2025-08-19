@@ -55,7 +55,8 @@ if (isset($_SESSION['cart']) && count($_SESSION['cart']) > 0) {
 </head>
 
 <body class="d-flex flex-column min-vh-100">
-    <?php include './components/header.php'; ?>
+    <?php include './components/header.php';
+    include './controls/fetchDelivery.php'; ?>
 
     <section id="cart_product" class="flex-grow-1 py-5">
         <div class="container">
@@ -121,6 +122,16 @@ if (isset($_SESSION['cart']) && count($_SESSION['cart']) > 0) {
                     <?php else: ?>
                         <p class="text-center col-12">ไม่มีสินค้าในตระกล้า</p>
                     <?php endif; ?>
+
+                    <div class="mt-4 text-right">
+                        <h4><strong>Delivery Address:</strong></h4>
+                        <hr>
+                        <p><strong>Name:</strong> <?= htmlspecialchars($row['first_name']) . " " . htmlspecialchars($row['last_name']); ?></p>
+                        <p><strong>Address:</strong> <?= htmlspecialchars($row['address']); ?></p>
+                        <p><strong>Phone:</strong> <?= htmlspecialchars($row['phone']); ?></p>
+                        <p><strong>Email:</strong> <?= htmlspecialchars($row['email']); ?></p>
+                    </div>
+
                 </div>
             </div>
         </div>

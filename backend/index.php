@@ -26,7 +26,7 @@ if (!isset($_SESSION['role']) || $_SESSION['role'] !== 'admin') {
         <?php include '../backend/components/header.php'; ?>
 
         <main class="p-4 flex-grow-1">
-            <h2>Welcome ชานนท์ ปฏิพิมพาคม</h2>
+            <h2>Welcome</h2>
             <p>มรึงอยู่หน้า Dashboard</p>
             ส่วนของแสดง box เนื้อหาใน dashboard และ card ต่างๆ สามารถเพิ่มได้ตามต้องการ
             <div class="row mt-4 gap-4">
@@ -53,7 +53,7 @@ if (!isset($_SESSION['role']) || $_SESSION['role'] !== 'admin') {
                         <div class="card-body">
                             <h5 class="card-title">Total Orders</h5>
                             <p class="card-text">จำนวนคำสั่งซื้อทั้งหมด</p>
-                            <a href="orders.php" class="btn btn-primary">ดูรายละเอียด</a>
+                            <a href="../cart.php" class="btn btn-primary">ดูรายละเอียด</a>
                         </div>
                     </div>
                 </div>
